@@ -1,0 +1,114 @@
+[
+  {
+    "case": 0,
+    "mode": "repeated",
+    "model": "qwen-plus",
+    "input": 604,
+    "output": 9,
+    "seconds": 0.61,
+    "verdict": [
+      1,
+      2,
+      3
+    ],
+    "ok": true
+  },
+  {
+    "case": 0,
+    "mode": "compact",
+    "model": "qwen-plus",
+    "input": 313,
+    "output": 9,
+    "seconds": 0.68,
+    "verdict": [
+      1,
+      2,
+      3
+    ],
+    "ok": true
+  },
+  {
+    "case": 1,
+    "mode": "compact",
+    "model": "qwen-plus",
+    "input": 313,
+    "output": 9,
+    "seconds": 0.47,
+    "verdict": [
+      1,
+      2,
+      3
+    ],
+    "ok": true
+  },
+  {
+    "case": 1,
+    "mode": "repeated",
+    "model": "qwen-plus",
+    "input": 604,
+    "output": 9,
+    "seconds": 0.57,
+    "verdict": [
+      1,
+      2,
+      3
+    ],
+    "ok": true
+  },
+  {
+    "case": 2,
+    "mode": "repeated",
+    "model": "qwen-plus",
+    "input": 604,
+    "output": 9,
+    "seconds": 0.49,
+    "verdict": [
+      1,
+      2,
+      3
+    ],
+    "ok": true
+  },
+  {
+    "case": 2,
+    "mode": "compact",
+    "model": "qwen-plus",
+    "input": 313,
+    "output": 9,
+    "seconds": 0.59,
+    "verdict": [
+      1,
+      2,
+      3
+    ],
+    "ok": true
+  },
+  {
+    "case": 3,
+    "mode": "compact",
+    "model": "qwen-plus",
+    "input": 313,
+    "output": 9,
+    "seconds": 0.52,
+    "verdict": [
+      1,
+      2,
+      3
+    ],
+    "ok": true
+  },
+  {
+    "case": 3,
+    "mode": "repeated",
+    "model": "qwen-plus",
+    "input": 604,
+    "output": 9,
+    "seconds": 0.52,
+    "verdict": [
+      1,
+      2,
+      3
+    ],
+    "ok": true
+  }
+]

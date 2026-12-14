@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.venv/
+runs/
+.env
+*.log
+.runtime/
+launcher.lock
+.env.*
+!.env.example
+*.py[cod]
+ux[0-9]*.png
+docs/resume.md
